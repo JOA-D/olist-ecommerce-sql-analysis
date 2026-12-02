@@ -1,0 +1,7 @@
+relationship,child_non_null_rows,orphan_rows
+orders.customer_id,99441,0
+items.order_id,112650,0
+items.product_id,112650,0
+items.seller_id,112650,0
+payments.order_id,103886,0
+reviews.order_id,99224,0
