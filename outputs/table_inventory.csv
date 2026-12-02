@@ -1,0 +1,10 @@
+file,rows,columns,memory_mb
+olist_customers_dataset.csv,99441,5,26.59
+olist_geolocation_dataset.csv,1000163,5,129.38
+olist_order_items_dataset.csv,112650,7,35.99
+olist_order_payments_dataset.csv,103886,5,16.23
+olist_order_reviews_dataset.csv,99224,7,20.14
+olist_orders_dataset.csv,99441,8,42.7
+olist_products_dataset.csv,32951,9,4.44
+olist_sellers_dataset.csv,3095,4,0.39
+product_category_name_translation.csv,71,2,0.01
