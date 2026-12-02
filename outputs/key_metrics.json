@@ -1,0 +1,28 @@
+{
+  "dataset_rows": {
+    "olist_customers_dataset.csv": 99441,
+    "olist_geolocation_dataset.csv": 1000163,
+    "olist_order_items_dataset.csv": 112650,
+    "olist_order_payments_dataset.csv": 103886,
+    "olist_order_reviews_dataset.csv": 99224,
+    "olist_orders_dataset.csv": 99441,
+    "olist_products_dataset.csv": 32951,
+    "olist_sellers_dataset.csv": 3095,
+    "product_category_name_translation.csv": 71
+  },
+  "orders_total": 99441,
+  "orders_delivered": 96478,
+  "item_sales_value": 13591643.7,
+  "freight_value": 2251909.54,
+  "average_review_score": 4.086,
+  "delivered_orders_delivery_eligible": 96470,
+  "late_delivered_orders": 7826,
+  "late_delivery_rate_pct": 8.11,
+  "unique_customers": 96096,
+  "customers_with_2plus_orders": 2997,
+  "repeat_customer_rate_pct": 3.12,
+  "notes": [
+    "Item sales value is SUM(order_items.price), excludes freight. Not profit or accounting revenue.",
+    "Item and payment records were aggregated separately at order grain before joining."
+  ]
+}
