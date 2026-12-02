@@ -1,0 +1,5 @@
+# Raw third-party dataset files are intentionally excluded.
+data/raw/*.zip
+data/raw/*.csv
+.DS_Store
+*.log
